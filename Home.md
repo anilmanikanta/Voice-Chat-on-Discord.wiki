@@ -1,4 +1,6 @@
-# A beginner guide on using the Steam platform
+A beginner guide on using the Steam platform
+
+Table of Contents
 In this topic you will learn how to get started with Steam. Here are the features this guide is going to cover:
 1. [What is Steam and What is it used for?](#What-is-Steam-and-What-is-it-used-for?)
 2. [How to Add Friends?](#How-to-Add-Friends?)
@@ -7,23 +9,23 @@ In this topic you will learn how to get started with Steam. Here are the feature
 5. [How to Start a Game](How-to-Start-a-Game)
 
 
-## What is Steam and What is it used for?
+# What is Steam and What is it used for?
 Steam is a free cloud-based gaming library. It is an online platform which allows its users to:
 * Purchase, play and discuss games.
 * Use any computer to play the games they have bought from their Steam accounts.
 * Store a large collection of games without using too much computer memory.
 
-## How to Add Friends?
+# How to Add Friends?
 As a Steam user, you can add people as friends. This allows you to:
 * See when they are online
 * Send messages
 * See what games they are playing
 * Purchase games for them, and many more options.
 
-### Prerequisites
+## Prerequisites
 To be able to add friends, you need to be logged into your Steam account.
 
-### Steps
+## Steps
 * Open the Steam client.
 * Click on the footer of the client menu, where it says **Friends&Chat**.
 * Click on the add friend icon.
@@ -32,33 +34,32 @@ To be able to add friends, you need to be logged into your Steam account.
 * When you find your friend, click on the **Add as Friend** button.
 Once you **click** on the button, a friend request will be sent to the user. They will have to accept it to become friends.
 
-## How to Search for Games
-### Prerequisites
+# How to Search for Games
+## Prerequisites
 To be able to search for games, you need to be logged into your Steam account.
-### Steps
+## Steps
 * Open the Steam client.
 * Go to the search field.
 * Write the name of the game.
 If the game is available in Steam, it will show up on the screen.
 
-## How to add games to wish list
+# How to add games to wish list
 Adding a game to your wishlist helps you keep track of all the games that you are interested in, but not ready to buy.
 
-### Prerequisites
+## Prerequisites
 To add a game to your wish list, you need to be logged into your Steam account.
 
-### Steps
+## Steps
 1. Search for the game you want to add to your wish list (You can use [How to search for games?](https://github.com/anilmanikanta/Voice-Chat-on-Discard/wiki/A-beginner-guide-on-using-the-Steam-platform#How-to-search-for-games) for reference).
 1. Select it to open its profile.
 1. Click on the **Add to your wish list** button.
 
 After successfully adding to wishlist it will display this on the screen.
 
-## How to Purchase a Game
-### Prerequisites
+# How to Purchase a Game
+## Prerequisites
 To purchase a game, you need to be logged into your Steam account.
-
-### Steps
+## Steps
 1. Search for the game you want to purchase (You can use [How to search for games?](https://github.com/anilmanikanta/Voice-Chat-on-Discard/wiki/Getting-Started-With-Steam#How-to-search-for-games) for reference).
 1. Select it to open its profile.
 1. Scroll down until you see an option **Add to Cart**.
@@ -72,11 +73,10 @@ It will redirect you to the Payment Info screen.
 
 A **Thank you for your purchase** screen appears, telling you that an email confirmation of your purchase has been sent to you.
 
-## How to Start a Game
-### Prerequisites
+# How to Start a Game
+## Prerequisites
 To start a game, you need to be logged into your Steam account and to own at least one game.
-
-### Steps
+## Steps
 1. Click on **Library**.
 1. On the left side of the screen you see all of your games in your library. Select the game you wish to start.
 1. Click on **Play**.
