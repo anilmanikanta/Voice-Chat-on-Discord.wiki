@@ -1,85 +1,60 @@
-A beginner guide on using the Steam platform
+# Steam Remote Play - Set Up Your Personal Cloud Gaming PC
+Follow this guide to set up Steam Remote Play for all your devices. Your devices don't even have to be in the same vicinity, but latency can be kept to a minimum if your devices are close by when using Steam cloud gaming.
 
-Table of Contents
+Cloud gaming is becoming increasingly popular and it's an affordable option if you don't want to spend thousands of dollars on gaming hardware, now that graphic cards are selling more than twice the MSRP price.
+
+
+Contents
 In this topic you will learn how to get started with Steam. Here are the features this guide is going to cover:
-1. [What is Steam and What is it used for?](#What-is-Steam-and-What-is-it-used-for?)
-2. [How to Add Friends?](#How-to-Add-Friends?)
-3. [How to Search for Games](#How-to-Search-for-Games)
-4. [How to Purchase a Game](#How-to-Purchase-a-Game)
-5. [How to Start a Game](#How-to-Start-a-Game)
+1. [What is Steam Link?](#What-is-Steam-Link)
+2. [How Does Steam Remote Play Work?](#How-Does-Steam-Remote-Play-Work?)
+3. [Can Steam Remote Play Over the Internet?](#Can-Steam-Remote-Play-Over-the-Internet?)
+4. [How to Set Up the Host Computer for Remote Play?](#How-to-Set-Up-the-Host-Computer-for-Remote-Play?)
+5. [How to Set Up a Guest Device for Steam Remote Play?](#How-to-Set-Up-a-Guest-Device-for-Steam-Remote-Play?)
 
 
-# What is Steam and What is it used for?
-Steam is a free cloud-based gaming library. It is an online platform which allows its users to:
-* Purchase, play and discuss games.
-* Use any computer to play the games they have bought from their Steam accounts.
-* Store a large collection of games without using too much computer memory.
+## What is Steam Link?
+Steam Link is Chromecast-type device that connects wirelessly to another computer running steam. It was described as a sort of wireless HDMI and that's what it was basically: a remote display solution, but with some latency tweaks applied that improve the remote gaming experience.
 
-# How to Add Friends?
-As a Steam user, you can add people as friends. This allows you to:
-* See when they are online
-* Send messages
-* See what games they are playing
-* Purchase games for them, and many more options.
+The hardware itself was already discontinued, but it was replaced by **Steam Remote Play**. Instead of using hardware, you're now using apps on the guest device that connects to your main gaming rig.
 
-## Prerequisites
-To be able to add friends, you need to be logged into your Steam account.
+Remote Play Supported devices:
+* Windows, Mac, Linux
+* Apple iPhone, iPad, and Apple TV
+* Android TV, Tablets, and Phones
+* Samsung Smart TVs
+* Rasberry Pi 3, 3+, and 4
 
-## Steps
-* Open the Steam client.
-* Click on the footer of the client menu, where it says **Friends&Chat**.
-* Click on the add friend icon.
-* You will be redirected to the Add Friends Menu, where you can input your friend's profile name.
-* After input, press Enter. It will display users found with that username.
-* When you find your friend, click on the **Add as Friend** button.
-Once you **click** on the button, a friend request will be sent to the user. They will have to accept it to become friends.
+## How Does Steam Remote Play Work?
+Very similar to remote cloud gaming, Steam Remote Play uses your main computer (**host**) to render games, and encode and stream the gameplay to your remote devices (**guests**).
+Controlling the game is done via a game controller (including the old Steam Controller), touch controls (software overlays that display on top of the Remote Play app), or an already connected mouse and keyboard (if it's another computer).
 
-# How to Search for Games
-## Prerequisites
-To be able to search for games, you need to be logged into your Steam account.
-## Steps
-* Open the Steam client.
-* Go to the search field.
-* Write the name of the game.
-If the game is available in Steam, it will show up on the screen.
 
-# How to add games to wish list
-Adding a game to your wishlist helps you keep track of all the games that you are interested in, but not ready to buy.
+## Can Steam Remote Play Over the Internet?
+An important requirement is that both the guest and host devices have to be connected to the same network.
+Remote Play worked flawlessly on 4G+ connection. 
+**Note**: You must have enough gigabytes in your carrier plan and a solid data connection.
 
-## Prerequisites
-To add a game to your wish list, you need to be logged into your Steam account.
+## How to Set Up the Host Computer for Remote Play?
+1. Launch the Stream client on your Host computer and enable Remote Play.
+2. Open **Steam** and access the Steam menu, then _Settings_.
+3. Navigate to **Remote Play** and toggle the _Enable Remote Play_ options.
 
-## Steps
-1. Search for the game you want to add to your wish list (You can use [How to search for games?](https://github.com/anilmanikanta/Voice-Chat-on-Discard/wiki/A-beginner-guide-on-using-the-Steam-platform#How-to-search-for-games) for reference).
-1. Select it to open its profile.
-1. Click on the **Add to your wish list** button.
+In the same window, you can select a few options including pairing with a Steam Link hardware box, unpairing all previously paired devices, setting a security pin that must be entered on the guest at the start of each session.
+You can also select control quality-related options for clients. These can also be managed separately on the guest devices via the Remote Play app and will override the settings from this screen.
 
-After successfully adding to wishlist it will display this on the screen.
+## How to Set Up a Guest Device for Steam Remote Play?
 
-# How to Purchase a Game
-## Prerequisites
-To purchase a game, you need to be logged into your Steam account.
-## Steps
-1. Search for the game you want to purchase (You can use [How to search for games?](https://github.com/anilmanikanta/Voice-Chat-on-Discard/wiki/Getting-Started-With-Steam#How-to-search-for-games) for reference).
-1. Select it to open its profile.
-1. Scroll down until you see an option **Add to Cart**.
-1. Click on the **Add to Cart** button.
-1. Then click on the **Purchase for myself** option.
-It will redirect you to the Payment Info screen.
-1. Select your payment method and input the required information.
-1. Click on **Continue**.
-1. Check the box **I agree to the terms and conditions**.
-1. Click on **Purchase**.
+1. Download the appropriate Steam Link app and install it.
+2. Launch the **Steam Link App**.
+3. Pair a controller, select touch controls, or press Skip to use included keyboard and mouse.
+4. The app will then automatically scan for new computers running Steam.
+5. Enter a Pin on the Host computer to confirm the connection request.
+6. Perform speed test once connection is established.
+7. Select the host computer you want to connect to and press **Start Playing**.
+8. Steam will start on both the host and guest, **mirroring the screen contents**. 
+9. Your guest device might show some overlays, if you're using touch controls instead of hardware controls.
+10. Press and three-dot menu (Android) or hold ESC (Windows) to access settings and adjust on the fly. You can change Controller settings and streaming quality.
+11. Below image sshows how the games look on Android and on Windows laptops, streamed from a 4K monitor.
 
-A **Thank you for your purchase** screen appears, telling you that an email confirmation of your purchase has been sent to you.
-
-# How to Start a Game
-## Prerequisites
-To start a game, you need to be logged into your Steam account and to own at least one game.
-## Steps
-1. Click on **Library**.
-1. On the left side of the screen you see all of your games in your library. Select the game you wish to start.
-1. Click on **Play**.
-
-The game will start.
 
