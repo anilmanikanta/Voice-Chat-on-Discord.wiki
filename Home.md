@@ -4,9 +4,9 @@ Table of Contents
 In this topic you will learn how to get started with Steam. Here are the features this guide is going to cover:
 1. [What is Steam and What is it used for?](#What-is-Steam-and-What-is-it-used-for?)
 2. [How to Add Friends?](#How-to-Add-Friends?)
-3. [How to Search for Games](How-to-Search-for-Games)
-4. [How to Purchase a Game](How-to-Purchase-a-Game)
-5. [How to Start a Game](How-to-Start-a-Game)
+3. [How to Search for Games](#How-to-Search-for-Games)
+4. [How to Purchase a Game](#How-to-Purchase-a-Game)
+5. [How to Start a Game](#How-to-Start-a-Game)
 
 
 # What is Steam and What is it used for?
